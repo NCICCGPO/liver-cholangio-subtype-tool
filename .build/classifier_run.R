@@ -79,20 +79,20 @@ y=rep.int(NA, length(x))
 z=rep.int(NA, length(x))
 
 y[x=="Inflammatory Class"]="Inflammatory"
-y[x=="CCA-like Progenitor"]="Cholangiocyte like stem"
-y[x=="HCC-like Progenitor"]="Hepatocyte like stem"
+y[x=="CCA-like Progenitor"]="Cholangiocytic"
+y[x=="HCC-like Progenitor"]="Oncofetal"
 y[x=="TP53 mutated"]="Focal genomic instability"
 y[x=="Beta catenin mutated"]="Wnt pathway activated"
 
 z[x=="Inflammatory Class"]="Inflammatory"
 z[x=="CCA-like Progenitor"]="Chol-like Stem"
-z[x=="HCC-like Progenitor"]="Hep-like Stem"
+z[x=="HCC-like Progenitor"]="Oncofetal"
 z[x=="TP53 mutated"]="FIST"
 z[x=="Beta catenin mutated"]="Wnt path"
 
 colnames(test_pred)[colnames(test_pred)=="Inflammatory Class"]="Inflammatory"
-colnames(test_pred)[colnames(test_pred)=="CCA-like Progenitor"]="Cholangiocyte like stem"
-colnames(test_pred)[colnames(test_pred)=="HCC-like Progenitor"]="Hepatocyte like stem"
+colnames(test_pred)[colnames(test_pred)=="CCA-like Progenitor"]="Cholangiocytic"
+colnames(test_pred)[colnames(test_pred)=="HCC-like Progenitor"]="Oncofetal"
 colnames(test_pred)[colnames(test_pred)=="TP53 mutated"]="Focal genomic instability"
 colnames(test_pred)[colnames(test_pred)=="Beta catenin mutated"]="Wnt pathway activated"
 
